@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/CMakeFiles/bootloader
+C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/CMakeFiles/bootloader.rule
+C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/CMakeFiles/bootloader-complete.rule
+C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

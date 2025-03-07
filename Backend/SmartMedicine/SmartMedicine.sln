@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMedicine.API", "SmartMedicine.API\SmartMedicine.API.csproj", "{8CED25A3-C276-4FF6-B5F9-68F9AEED009C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMedicine.Application", "SmartMedicine.Application\SmartMedicine.Application.csproj", "{984E0C12-04CA-4276-87CD-4E6662E28ADC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMedicine.Domain", "SmartMedicine.Domain\SmartMedicine.Domain.csproj", "{BBCAD8A1-AD41-4F73-A599-42C4630AB71C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMedicine.Infrastructure", "SmartMedicine.Infrastructure\SmartMedicine.Infrastructure.csproj", "{F2280D2D-12D8-4E09-9BA3-7D1ADA6BBF5D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMedicine.CoAP", "SmartMedicine.CoAP\SmartMedicine.CoAP.csproj", "{1E6FD04A-C4C7-4123-B223-C305711DE097}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartMedicine.CoAPClient", "SmartMedicine.CoAPClient\SmartMedicine.CoAPClient.csproj", "{2E6F225F-17EC-44E8-970D-1F3DF189EC6E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8CED25A3-C276-4FF6-B5F9-68F9AEED009C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CED25A3-C276-4FF6-B5F9-68F9AEED009C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CED25A3-C276-4FF6-B5F9-68F9AEED009C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CED25A3-C276-4FF6-B5F9-68F9AEED009C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{984E0C12-04CA-4276-87CD-4E6662E28ADC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{984E0C12-04CA-4276-87CD-4E6662E28ADC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{984E0C12-04CA-4276-87CD-4E6662E28ADC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{984E0C12-04CA-4276-87CD-4E6662E28ADC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BBCAD8A1-AD41-4F73-A599-42C4630AB71C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BBCAD8A1-AD41-4F73-A599-42C4630AB71C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BBCAD8A1-AD41-4F73-A599-42C4630AB71C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BBCAD8A1-AD41-4F73-A599-42C4630AB71C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F2280D2D-12D8-4E09-9BA3-7D1ADA6BBF5D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2280D2D-12D8-4E09-9BA3-7D1ADA6BBF5D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2280D2D-12D8-4E09-9BA3-7D1ADA6BBF5D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2280D2D-12D8-4E09-9BA3-7D1ADA6BBF5D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E6FD04A-C4C7-4123-B223-C305711DE097}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E6FD04A-C4C7-4123-B223-C305711DE097}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E6FD04A-C4C7-4123-B223-C305711DE097}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E6FD04A-C4C7-4123-B223-C305711DE097}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2E6F225F-17EC-44E8-970D-1F3DF189EC6E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E6F225F-17EC-44E8-970D-1F3DF189EC6E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E6F225F-17EC-44E8-970D-1F3DF189EC6E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E6F225F-17EC-44E8-970D-1F3DF189EC6E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

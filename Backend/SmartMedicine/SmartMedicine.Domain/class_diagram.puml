@@ -1,0 +1,67 @@
+@startuml
+
+skinparam groupInheritance 2
+
+class Plate {
+    + int Id
+    + int PlateGroupId
+    + string IMEI 
+    + string Name 
+    + string Description 
+}
+
+class PlateGroup {
+    + int Id
+    + int ThresholdId
+    + string Name
+    + string Description
+}
+
+class PlateData {
+    + int Id
+    + int PlateId
+    + long Time
+    + double BatteryPercentage
+    + double Light
+    + double GForce
+    + double Temperature
+    + double Humidity
+}
+
+class PlateGroupThreshold {
+    + int Id
+    + int PlateGroupId
+    + double BatteryPercentageMin
+    + double BatteryPercentageMax
+    + double LightMin
+    + double LightMax
+    + double GForceMin
+    + double GForceMax
+    + double TemperatureMin
+    + double TemperatureMax
+    + double HumidityMin
+    + double HumidityMax
+}
+
+enum Thresholds <<Flags>> {
+    MinBatteryPercentage
+    MaxBatteryPercentage
+    MinLight
+    MaxLight
+    MinGForce
+    MaxGForce
+    MinTemperature
+    MaxTemperature
+    MinHumidity
+    MaxHumidity
+}
+
+Plate --> "1 " PlateGroup : "Group"
+Plate --> "* " PlateData : "Data"
+PlateData --> "1 " Plate : "Plate"
+PlateData --> "1 " Thresholds : "BreachedThresholds"
+PlateGroup --> "* " Plate : "Plates"
+PlateGroup --> "1 " PlateGroupThreshold : "Threshold"
+PlateGroupThreshold --> "1 " PlateGroup : "Group"
+
+@enduml

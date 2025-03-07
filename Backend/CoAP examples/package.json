@@ -1,0 +1,17 @@
+{
+  "name": "coapbackend",
+  "version": "1.0.0",
+  "description": "smart plates test CoAP",
+  "main": "index.js",
+  "scripts": {
+    "startServer": "node ./src/mainServer.js",
+    "startClient": "node ./src/mainClient.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Koen van Mourik",
+  "license": "ISC",
+  "dependencies": {
+    "coap": "^1.0.11",
+    "node-coap-client": "^2.1.0"
+  }
+}

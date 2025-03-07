@@ -1,0 +1,40 @@
+#containingDiv {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 1%;
+    row-gap: 20px;
+}
+
+@media screen and (max-width: 590px) {
+    #div1 {
+        max-width: 100%;
+    }
+    #div2 {
+        max-width: none;
+    }
+  }
+
+  @media screen and (min-width: 591px) {
+    #div1 {
+        max-width: 48%;
+    }
+    #div2 {
+        max-width: 48%;
+    }
+  }
+
+  #div1:hover {
+    border-radius: 8px;
+    -webkit-box-shadow: 0px 0px 14px 0px rgba(110, 146, 201, 0.64);
+    -moz-box-shadow: 0px 0px 14px 0px rgba(110, 146, 201, 0.64);
+    box-shadow: 0px 0px 14px 0px rgba(110, 146, 201, 0.64);
+  }
+
+  #div2:hover {
+    border-radius: 8px;
+    -webkit-box-shadow: 0px 0px 14px 0px rgba(110, 146, 201, 0.64);
+    -moz-box-shadow: 0px 0px 14px 0px rgba(110, 146, 201, 0.64);
+    box-shadow: 0px 0px 14px 0px rgba(110, 146, 201, 0.64);
+  }

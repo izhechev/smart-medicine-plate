@@ -1,0 +1,9 @@
+.loginBackground {
+    background-image: url("assets/background2.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.loginPaper {
+    max-width: 500px;
+}

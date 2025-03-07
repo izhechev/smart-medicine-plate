@@ -1,0 +1,10 @@
+# Name,   Type, SubType, Offset,  Size, Flags
+# Note: if you have increased the bootloader size, make sure to update the offsets to avoid overlap
+nvs,      data, nvs,     0x9000,  0x6000,
+phy_init, data, phy,     0xf000,  0x1000,
+# 0x10000 == 64K
+factory,  app,  factory, 0x10000, 1M,
+# If at some point we want over the air updates:
+#ota_1,   app, ota_1,    ,        1M,
+#ota_2,   app, ota_2,    ,        1M,
+storage,  data, spiffs,  ,        200K,

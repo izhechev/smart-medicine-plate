@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "C:/project/smart-medicine-process-main/smart-medicine-process-main/src/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}

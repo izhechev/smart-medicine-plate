@@ -1,0 +1,41 @@
+services:
+  mongodb_container:
+    image: mongo:latest
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: rootpassword
+    ports:
+      - 27017:27017
+    volumes:
+      - ./mongo-init.js:/docker-entrypoint-initdb.d/mongo-init.js:ro
+      - mongodb_storage:/data/db
+    restart: on-failure
+
+  backend:
+    build: .
+    environment:
+      - ACCESS_TOKEN_SECRET=f23ec63bb334b5f26fb1afb4a285b36b4b0583437950f382d0afb78ae6f75915516c325a4adb214e400766576b6b5217d8cfa649996e29f610880f0cb0d4760c
+      - REFRESH_TOKEN_SECRET=e2d8edc8743f8f4f4a51db22ff66ccb8e92cf3845cc27237eba2a7cb763286b8551048ea143f9bfe17b018d7ab9eedc1bb33bc84060a81b7807afb95fff224c3
+
+    depends_on:
+      - mongodb_container
+    ports:
+      - 8080:8080
+      - 5683:5683/udp
+    restart: on-failure
+
+  frontend:
+    build:
+      context: ../../Frontend/connected-plates-viewer/
+      dockerfile: Dockerfile
+      args:
+        REACT_APP_BACKENDAPIBASEURL: "http://localhost:8080/"
+    depends_on:
+      - backend
+    ports:
+      - 3000:80
+    restart: on-failure
+
+volumes:
+  mongodb_storage:
+  data: ~
